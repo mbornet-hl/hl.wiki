@@ -1,9 +1,9 @@
-Welcome to the hl wiki!
+Welcome to the **hl wiki** !
 
-hl is a simple command that colorizes strings with basic terminal colors according to regular expressions.
+**hl** is a simple command that colorizes strings with basic terminal colors according to regular expressions.
 It can be used to highlight log files, configuration files, output of various commands, and so on. It is also helpful to locate useful informations in a screen full of text.
 hl can handle 42 colors.
-Thanks to the configuration file .hl.cfg , the syntax of the hl command is considerably simplified.
+Thanks to configuration files, the syntax of the **hl** command is considerably simplified.
 
 **hl** is a command that can colorize texts such as text files, log files, or command outputs.
 To use it on your system, you need to download the source files : 
@@ -23,11 +23,11 @@ cc    -c -o cr_main.o cr_main.c
 cc    -c -o cr_gpri.o cr_gpri.c
 lex  -t cr_lex.l > cr_lex.c
 cc    -c -o cr_lex.o cr_lex.c
-./hl: version 1.84
+./hl: version 1.91
 rm cr_lex.c
 mv src/hl .
 ./hl -V
-./hl: version 1.84
+./hl: version 1.91
 make: [hl] Error 1 (ignored)
 ```
 The generated **hl** file contains the executable binary file.
@@ -57,7 +57,7 @@ $ hl -V
 ```
 and it should display the command's version, like : 
 ```
-hl: version 1.84
+hl: version 1.91
 ```
 Then you can copy configuration files in their own directories : 
 ```
@@ -67,7 +67,13 @@ and :
 ```
 $ cp config_files/.hl.cfg $HOME
 ```
-Once this is done, you can use the configurations defined in the configuration files, by placing their name after a double dash, like : 
+or copy the files from the **config_files** directory to any place you want on your system, as long as you define the environment variables **HL_CONF** and **HL_CONF_GLOB** to describe your configuration environment, for example :
+``` 
+export HL_CONF='/DATA3/projets/hl/config_files:/home/machine/mb:/etc/default/hl'
+export HL_CONF_GLOB='hl_*.cfg:hl.cfg:.hl_*.cfg:.hl.cfg:hl_*.config'
+```
+
+Once this is done, you can use the configurations defined in the configuration files, by simply placing their name after a double dash, like : 
 ```
 $  xxd hl | hl --xxd
 ```
@@ -80,8 +86,10 @@ and once you have got a set of options that suits your needs, you can create a c
 If you understand french, you can read the following item : 
 https://connect.ed-diamond.com/Linux-Pratique/LP-093/Colorisez-vos-textes-avec-la-commande-hl
 
-Man pages displayed by the man command can be colorized using the script hl_man as a pager. For example, you can set the MANPAGER variable like this :
+Man pages displayed by the man command can be colorized using the script hl_man as a pager. For example, you can set the **MANPAGER** variable like this :
 ```
 $ export MANPAGER='/usr/local/bin/hl_man'
 ```
 then use the man command as usual.
+
+Now, you can define your own configurations using simple text strings or regular expressions and boldly go where no developer has gone before !
