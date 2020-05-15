@@ -92,4 +92,74 @@ $ export MANPAGER='/usr/local/bin/hl_man'
 ```
 then use the man command as usual.
 
+You have several ways to list configurations : 
+1.   with **hl -H**, you will only have a list of the configuration, such as : 
+```
+  Configurations :
+    --C
+    --dmidecode
+    --show_disks
+    --show_all_disks
+    --sccs
+    --acl
+    --apt-get
+    --jigdo
+    --ll
+    --ls_doc
+    --man
+    ...
+```
+
+2. with **hl -vH**, you will have a list of options preceeded by the name of the configuration file in which the configuration is defined, such as : 
+```
+  Configurations :
+/home/machine/mb/hl_conf/hl_C.cfg                  : C
+/home/machine/mb/hl_conf/hl_HW.cfg                 : dmidecode
+/home/machine/mb/hl_conf/hl_HW.cfg                 : show_disks
+/home/machine/mb/hl_conf/hl_HW.cfg                 : show_all_disks
+/home/machine/mb/hl_conf/hl_SCCS.cfg               : sccs
+/home/machine/mb/hl_conf/hl_acl.cfg                : acl
+/home/machine/mb/hl_conf/hl_cmds.cfg               : apt-get
+/home/machine/mb/hl_conf/hl_cmds.cfg               : jigdo
+/home/machine/mb/hl_conf/hl_cmds.cfg               : ll
+/home/machine/mb/hl_conf/hl_cmds.cfg               : ls_doc
+/home/machine/mb/hl_conf/hl_cmds.cfg               : man
+...
+```
+
+3. with **hl -vvH, you will also have the details of each configuration : 
+```
+  Configurations :
+/home/machine/mb/hl_conf/hl_C.cfg                  : C
+      -e
+      -%c
+      /\*
+      -.
+      \*/
+      -g
+      \<(void|bool|char|int|long|unsigned|float|double|struct|enum)\>
+      -y
+      \<(sizeof|switch|case|default|for|while|if|else|[0-9]|stderr|stdout)\>
+      -m
+      (\\n|\\r|\\b)
+      -y
+      ".*"
+      -m
+      ^[        ]*#[a-zA-Z]+
+      -y
+      ^[        ]*#include[     ]+(<.*>|".*")
+
+/home/machine/mb/hl_conf/hl_HW.cfg                 : dmidecode
+      -e
+      -1B
+      ^#.*
+      -3g
+      ^Handle .+
+      -2B
+      ^[^       ].+
+      -3b
+      Manufacturer:
+...
+```
+
 Now, you can define your own configurations using simple text strings or regular expressions and boldly go where no developer has gone before !
