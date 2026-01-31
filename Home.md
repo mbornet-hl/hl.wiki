@@ -6,7 +6,7 @@ It can be used to highlight log files, configuration files, output of various co
 Thanks to configuration files, the syntax of the **hl** command is considerably simplified.
 
 **hl** is a command that can colorize texts such as text files, log files, or command outputs.
-To use it on your system, you can install the [Debian package](https://github.com/mbornet-hl/hl/wiki/Debian-package) or compile it from the source files with the following steps :<br>
+To use it on your system, you can install the [Debian package](https://github.com/mbornet-hl/hl/wiki/Debian-package) or compile it from the source files with the following steps :<br><br>
 Download the source files : 
 ```
 $ git clone https://github.com/mbornet-hl/hl
