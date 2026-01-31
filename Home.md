@@ -24,11 +24,11 @@ cc    -c -o cr_main.o cr_main.c
 cc    -c -o cr_gpri.o cr_gpri.c
 lex  -t cr_lex.l > cr_lex.c
 cc    -c -o cr_lex.o cr_lex.c
-./hl: version 1.92
+./hl: version 1.176
 rm cr_lex.c
 mv src/hl .
 ./hl -V
-./hl: version 1.92
+./hl: version 1.176
 make: [hl] Error 1 (ignored)
 ```
 The generated **hl** file contains the executable binary file.
