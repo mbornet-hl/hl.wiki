@@ -58,7 +58,7 @@ $ hl -V
 ```
 and it should display the command's version, like :
 ```
-hl: version 1.92
+hl: version 1.176
 ```
 Then you can copy configuration files in their own directories :
 ```
