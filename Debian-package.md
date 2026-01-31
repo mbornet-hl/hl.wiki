@@ -6,7 +6,7 @@ To install it, on Debian and on Debian based distributions, you can type the fol
 # wget https://github.com/mbornet-hl/hl/raw/master/packages/deb/1.176-2/hl_1.176-2_amd64.deb
 # dpkg -i hl_1.176-2_amd64.deb
 </pre>
-To verify that the package has been instaleld, type : 
+To verify that the package has been installed, type : 
 <pre># dpkg -l hl
 </pre>
 and you should see something like : 
